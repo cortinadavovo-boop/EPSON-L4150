@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font: 12px "Segoe UI", Tahoma, Arial, sans-serif; background: #fff; color: #000; user-select: none; cursor: default; overflow: hidden; padding: 8px 11px 10px; position: relative; }
+.list { height: 168px; border: 1px solid #828790; background: #fff; overflow: auto; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th { text-align: left; font-weight: 400; height: 26px; padding: 0 6px; border-right: 1px solid #e5e5e5; }
+th.c1 { width: 169px; } th.c2 { width: 169px; } th.c3 { width: 168px; } th.c4 { border-right: 0; }
+td { height: 22px; padding: 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+tr.sel td { background: #cce8ff; }
+.r1, .r2, .r3 { display: flex; align-items: center; gap: 12px; }
+.r1 { margin-top: 18px; }
+.r2 { margin-top: 12px; }
+.r3 { margin-top: 20px; }
+.sp { flex: 1; }
+.wbtn {
+  min-width: 90px; height: 24px; padding: 0 12px; font: inherit; color: #000;
+  background: #fdfdfd; border: 1px solid #d1d1d1; border-bottom-color: #b9b9b9; border-radius: 4px;
+}
+.wbtn:hover:not([disabled]) { background: #f3f3f3; }
+.wbtn.focus { border-color: #0067c0; box-shadow: inset 0 0 0 1px #0067c0; }
+.wbtn[disabled] { color: #a0a0a0; background: #f4f4f4; border-color: #e4e4e4; }
+.wbtn.wide { width: 186px; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+.shield { opacity: .45; }
+.help { width: 22px; height: 22px; border-radius: 50%; background: #2f5fc8; color: #fff; font: 700 15px/22px "Segoe UI", Arial, sans-serif; text-align: center; }
+.ov { position: absolute; inset: 0; background: rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center; }
+.ov[hidden] { display: none; }
+.dlg { width: 330px; background: #fff; border: 1px solid #6d6d6d; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.dt { padding: 8px 10px; }
+.db { padding: 6px 16px 12px; }
+.db label { display: block; margin: 8px 0 3px; }
+.db input, .db select { width: 100%; height: 24px; font: inherit; border: 1px solid #8a8a8a; border-radius: 2px; background: #fff; padding: 0 4px; }
+.df { display: flex; justify-content: flex-end; gap: 8px; padding: 10px 12px; background: #f0f0f0; }

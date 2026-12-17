@@ -1,0 +1,35 @@
+directories:
+  output: dist
+  buildResources: build
+appId: br.com.simulador.epsonl4150
+productName: Epson Status Monitor
+copyright: Simulador de treinamento - nao afiliado a Seiko Epson
+files:
+  - filter:
+      - src/**/*
+      - build/icon.ico
+      - package.json
+asar: true
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: Instalador_Epson_L4150.exe
+  shortcutName: EPSON Status Monitor
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  language: '1046'
+  runAfterFinish: false
+  include: build/installer.nsh
+portable:
+  artifactName: Epson Status Monitor.exe
+electronVersion: 33.4.11

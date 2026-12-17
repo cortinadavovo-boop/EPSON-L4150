@@ -1,0 +1,66 @@
+{
+  "name": "epson-scan-2-simulador",
+  "productName": "Epson Scan 2",
+  "version": "1.0.0",
+  "description": "Simulador do Epson Scan 2 (digitalização da Epson EcoTank L4150)",
+  "main": "src/main/main.js",
+  "author": "Simulador Epson L4150",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir --win --x64",
+    "dist": "electron-builder --win --x64",
+    "dist:portable": "electron-builder --win portable --x64",
+    "dist:setup": "electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "br.com.simulador.epsonscan2",
+    "productName": "Epson Scan 2",
+    "copyright": "Simulador de treinamento - nao afiliado a Seiko Epson",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Instalador_Epson_Scan_2.exe",
+      "shortcutName": "Epson Scan 2",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "language": "1046",
+      "runAfterFinish": false
+    },
+    "portable": {
+      "artifactName": "Epson Scan 2.exe"
+    }
+  }
+}

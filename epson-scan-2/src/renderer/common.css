@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font: 12px/1.35 "Segoe UI", Tahoma, Arial, sans-serif;
+  color: #000; background: #f0f0f0; user-select: none; cursor: default; overflow: hidden;
+}
+.btn {
+  font: inherit; color: #000; min-width: 90px; height: 26px; padding: 0 14px;
+  background: #e1e1e1; border: 1px solid #adadad; border-radius: 0;
+}
+.btn:hover { background: #e5f1fb; border-color: #0078d7; }
+.btn:active { background: #cce4f7; border-color: #005499; }
+.btn:focus-visible { outline: 1px dotted #000; outline-offset: -4px; }
+.btn[disabled] { color: #838383; background: #cccccc; border-color: #bfbfbf; }
+.btn.default { border: 2px solid #0078d7; }
+
+.overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,.18);
+  display: flex; align-items: center; justify-content: center; z-index: 100;
+}
+.dlg { width: 380px; background: #fff; border: 1px solid #5a5a5a; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.dlg-title { height: 30px; padding: 6px 10px; background: #fff; font-size: 12px; }
+.dlg-body { display: flex; gap: 14px; padding: 16px 18px 20px; background: #fff; min-height: 80px; }
+.dlg-icon {
+  flex: none; width: 32px; height: 32px; border-radius: 50%; color: #fff;
+  font: 700 18px/32px "Segoe UI", Arial, sans-serif; text-align: center;
+}
+.dlg-icon.error { background: #e81123; }
+.dlg-icon.info  { background: #0078d7; font-style: italic; font-family: Georgia, serif; }
+.dlg-icon.warn  { background: #f7b500; color: #000; }
+.dlg-text { flex: 1; font-size: 12px; }
+.dlg-text p { margin: 0 0 8px; }
+.dlg-foot { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 14px; background: #f0f0f0; }

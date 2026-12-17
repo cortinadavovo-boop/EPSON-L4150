@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+  <title>Definições do scanner</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="list">
+    <table>
+      <thead><tr><th class="c1">Nome</th><th class="c2">Modelo</th><th class="c3">Conexão/Endereço</th><th class="c4"></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="r1">
+    <button id="btnAdd" class="wbtn focus">Adicionar</button>
+    <button id="btnDel" class="wbtn" disabled>Apagar</button>
+    <span class="sp"></span>
+    <button id="btnRefresh" class="wbtn">Atualizar</button>
+  </div>
+  <div class="r2">
+    <button id="btnEdit" class="wbtn wide" disabled>
+      <svg class="shield" viewBox="0 0 16 16" width="16" height="16"><path d="M8 1 2 3v4.5c0 3.4 2.4 6 6 7.5 3.6-1.5 6-4.100 6-7.500V3z" fill="#2a6fdb"/><path d="M8 1v14c3.600-1.500 6-4.100 6-7.500V3z" fill="#f2c200"/><path d="M8 1 2 3v4.500C2 11 4.400 13.600 8 15z" fill="#2a6fdb"/></svg>
+      Ativar edição
+    </button>
+  </div>
+  <div class="r3">
+    <span class="help">?</span>
+    <span class="sp"></span>
+    <button id="btnOk" class="wbtn">OK</button>
+    <button id="btnCancel" class="wbtn">Cancelar</button>
+  </div>
+
+  <div id="addDlg" class="ov" hidden>
+    <div class="dlg">
+      <div class="dt">Adicionar scanner</div>
+      <div class="db">
+        <label for="aName">Nome</label><input id="aName" type="text" value="EPSON L4150 Series">
+        <label for="aModel">Modelo</label>
+        <select id="aModel"><option>L4150 Series</option><option>L4160 Series</option><option>L3150 Series</option></select>
+        <label for="aConn">Conexão</label>
+        <select id="aConn"><option>USB</option><option>Rede</option></select>
+      </div>
+      <div class="df"><button id="aOk" class="wbtn focus">OK</button><button id="aCancel" class="wbtn">Cancelar</button></div>
+    </div>
+  </div>
+  <script src="settings.js"></script>
+</body>
+</html>

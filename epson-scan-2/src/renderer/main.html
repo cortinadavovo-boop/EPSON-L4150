@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+  <title>Epson Scan 2</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="panel">
+      <div class="grp">
+        <label for="scanner">Scanner</label>
+        <select id="scanner"></select>
+        <button id="btnSettings" class="link">Definições do scanner...</button>
+      </div>
+      <div class="grp"><label for="source">Origem do documento</label>
+        <select id="source"><option>Vidro do scanner</option></select></div>
+      <div class="grp"><label for="paper">Tamanho do documento</label>
+        <select id="paper">
+          <option selected>A4 (210 x 297 mm)</option><option>Carta (216 x 279 mm)</option>
+          <option>Ofício (216 x 330 mm)</option><option>A5 (148 x 210 mm)</option>
+        </select></div>
+      <div class="grp"><label for="itype">Tipo de imagem</label>
+        <select id="itype"><option selected>Cor</option><option>Escala de cinzentos</option><option>Preto e branco</option></select></div>
+      <div class="grp"><label for="res">Resolução</label>
+        <select id="res"><option>75 dpi</option><option>150 dpi</option><option selected>300 dpi</option><option>600 dpi</option><option>1200 dpi</option></select></div>
+      <div class="grp"><label for="fmt">Formato da imagem</label>
+        <select id="fmt"><option selected>PDF</option><option>JPEG</option><option>PNG</option><option>TIFF</option></select></div>
+      <div class="grp"><label for="dest">Pasta de destino</label>
+        <input id="dest" type="text" value="Documentos" readonly></div>
+    </aside>
+    <section class="preview">
+      <div class="pvbar">Pré-visualização</div>
+      <div class="pvarea" id="pvarea">
+        <div id="pvempty">Clique em "Pré-visualização" ou "Digitalizar".</div>
+        <div id="sheet" class="sheet" hidden></div>
+      </div>
+    </section>
+  </div>
+  <footer>
+    <span id="status">Pronto.</span>
+    <span class="sp"></span>
+    <button id="btnPreview" class="wb">Pré-visualização</button>
+    <button id="btnScan" class="wb primary">Digitalizar</button>
+    <button id="btnClose" class="wb">Fechar</button>
+  </footer>
+  <script src="common.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

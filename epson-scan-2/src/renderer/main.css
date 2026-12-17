@@ -1,0 +1,29 @@
+body { background: #f3f3f3; display: flex; flex-direction: column; font-size: 12px; }
+.app { flex: 1; display: flex; min-height: 0; }
+.panel { width: 270px; padding: 12px 14px; background: #f7f7f7; border-right: 1px solid #d6d6d6; overflow: hidden; }
+.grp { margin-bottom: 9px; }
+.grp label { display: block; margin-bottom: 3px; color: #333; }
+select, input[type=text] {
+  width: 100%; height: 25px; font: inherit; background: #fff; border: 1px solid #8a8a8a; border-radius: 2px; padding: 0 4px;
+}
+input[readonly] { background: #efefef; color: #555; }
+.link { margin-top: 5px; padding: 0; border: 0; background: none; color: #0b5cb5; font: inherit; text-decoration: underline; }
+.link:hover { color: #003c80; }
+.preview { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.pvbar { height: 26px; line-height: 26px; padding: 0 12px; background: #e9e9e9; border-bottom: 1px solid #d0d0d0; font-weight: 600; }
+.pvarea { flex: 1; background: #8e9aab; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+#pvempty { color: #e8edf5; }
+.sheet { height: 470px; aspect-ratio: 210 / 297; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.45); }
+.sheet svg { width: 100%; height: 100%; display: block; }
+.sheet.gray { filter: grayscale(1); }
+.sheet.bw { filter: grayscale(1) contrast(6); }
+footer { height: 46px; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #ececec; border-top: 1px solid #d0d0d0; }
+.sp { flex: 1; }
+.wb { min-width: 110px; height: 28px; font: inherit; background: #fdfdfd; border: 1px solid #c9c9c9; border-radius: 4px; }
+.wb:hover { background: #eef5fc; border-color: #0067c0; }
+.wb.primary { background: #0067c0; border-color: #0067c0; color: #fff; }
+.wb.primary:hover { background: #1a78cb; }
+.wb[disabled] { color: #9a9a9a; background: #f1f1f1; border-color: #e0e0e0; }
+.bar-wrap { height: 16px; margin-top: 10px; background: #e6e6e6; border: 1px solid #bcbcbc; }
+.bar-fill { height: 100%; width: 0; background: #0067c0; }
+.pbody { display: block; }
